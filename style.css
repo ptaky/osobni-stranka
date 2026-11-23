@@ -1,3 +1,122 @@
+:root {
+  --surface: #FFFFFF;
+  --bg: #F3F5F4;
+  --secondary: #4D7260;
+  --primary: #1F3D2E;
+  --text: #18221D;
+
+  --soft: #d7dad8;
+  --border: #D2DBD6;
+  --muted: #526159;
+  --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
+  --shadow: rgba(24, 34, 29, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+
+  p, a { font-size: 1.25rem; }
+}
+
+/* ========== text styles ========== */
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+header a,
+footer a {
+  color: var(--surface);
+}
+
+header a:hover,
+footer a:hover {
+  color: var(--soft);
+  background-color: var(--secondary);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+}
+
+li {
+  padding: 0 0.25rem;
+}
+
+/* ========== layout styles ========== */
+
+body {
+  margin: 0;
+  padding: 0;
+
+  background-color: var(--bg);
+  color: var(--text);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  padding: 1rem;
+}
+
+header, footer {
+  background-color: var(--primary);
+  color: var(--surface);
+  padding: 1rem 5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+ h1 { margin-bottom: 0; }
+ p { margin-top: 0; }
+}
+
+
+/* ========== focus styles ========== */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background-color: var(--primary);
+  color: var(--surface);
+  padding: 0.75rem 1rem;
+  z-index: 1000;
+  border-radius: 0 0 0.5rem 0;
+  font-weight: bold;
+}
+
+.skip-link:focus-visible {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--primary);
+}
+
+header a:focus-visible,
+footer a:focus-visible {
+  outline: 3px solid var(--surface);
+}
+
+
 @media (min-width: 40em) {
   /* TODO */
 }
@@ -11,9 +130,9 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    /* TODO */
-  }
+  /* :root {
+    TODO
+  } */
 }
 
 @media (prefers-contrast: more) {
