@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --surface: #FFFFFF;
   --bg: #F3F5F4;
   --secondary: #4D7260;
@@ -224,9 +225,53 @@ footer a:focus-visible {
 }
 
 @media (prefers-color-scheme: dark) {
-  /* :root {
-    TODO
-  } */
+  :root {
+    --surface: #1A241F;
+    --bg: #111814;
+    --secondary: #8AB8A0;
+    --primary: #274A38;
+    --text: #EDF2EF;
+
+    --soft: #24322B;
+    --border: #34473D;
+    --muted: #B0C2B8;
+    --shadow: rgba(0, 0, 0, 0.35);
+  }
+
+  header,
+  footer,
+  header a,
+  footer a,
+  thead th,
+  .skip-link {
+    color: var(--text);
+  }
+
+  header a:hover,
+  footer a:hover {
+    background-color: var(--soft);
+    color: var(--text);
+  }
+
+  header a:focus-visible,
+  footer a:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 2px;
+  }
+
+  a {
+    color: var(--secondary);
+  }
+
+  a:hover {
+    color: var(--text);
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 2px;
+  }
 }
 
 @media (prefers-contrast: more) {
