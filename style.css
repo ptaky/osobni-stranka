@@ -172,6 +172,11 @@ table {
   border: 1px solid var(--border);
 }
 
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
 caption {
   font-weight: bold;
   margin-bottom: 0.5rem;
