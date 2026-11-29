@@ -27,7 +27,7 @@ html {
   --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
   --shadow: rgba(24, 34, 29, 0.08);
 
-  --link: #1E6B3A;
+  --link: #184A2C;
 }
 
 * {
@@ -48,7 +48,7 @@ img {
 /* ============================== text styles ============================== */
 
 a {
-  color: var(--primary);
+  color: var(--link);
   text-decoration: underline;
   border-radius: 0.25rem;
   transition: color 0.2s ease, background-color 0.2s ease;
