@@ -130,7 +130,8 @@ header p, footer p {
 }
 
 .card {
-  background-color: var(--surface);
+  background-color: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border);
   border-radius: 0.75rem;
   padding: 1.5rem;
@@ -373,7 +374,10 @@ footer a:focus-visible {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
