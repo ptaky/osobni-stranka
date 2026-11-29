@@ -26,6 +26,8 @@ html {
   --muted: #526159;
   --gradient: linear-gradient(135deg, var(--primary), var(--secondary));
   --shadow: rgba(24, 34, 29, 0.08);
+
+  --link: #0F52BA;
 }
 
 * {
