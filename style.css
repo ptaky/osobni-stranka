@@ -381,5 +381,77 @@ footer a:focus-visible {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  table,
+  th,
+  td,
+  blockquote {
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  header {
+    border-bottom: 2px solid CanvasText;
+  }
+
+  footer {
+    border-top: 2px solid CanvasText;
+  }
+
+  nav a {
+    border: 1px solid ButtonBorder;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  header a:focus-visible,
+  footer a:focus-visible,
+  .skip-link:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --surface: #000000;
+    --bg: #000000;
+    --primary: #000000;
+    --secondary: #80D4FF;
+    --text: #FFFFFF;
+    --border: #FFFFFF;
+    --gradient: none;
+    --shadow: none;
+  }
+
+  header,
+  footer,
+  header a,
+  footer a,
+  thead th,
+  .skip-link {
+    background-color: #000000;
+    color: #FFFFFF;
+  }
+
+  header a:hover,
+  footer a:hover {
+    background-color: #FFFFFF;
+    color: #000000;
+  }
+
+  .card,
+  table,
+  th,
+  td,
+  blockquote {
+    border: 2px solid #FFFFFF;
+    box-shadow: none;
+  }
+
+  a,
+  nav a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
 }
