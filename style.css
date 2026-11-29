@@ -275,7 +275,59 @@ footer a:focus-visible {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --surface: #FFFFFF;
+    --bg: #FFFFFF;
+    --primary: #000000;
+    --secondary: #003366;
+    --text: #000000;
+    --border: #000000;
+    --gradient: none;
+    --shadow: none;
+  }
+
+  * {
+    background-image: none;
+  }
+
+  header,
+  footer,
+  header a,
+  footer a,
+  thead th,
+  .skip-link {
+    background-color: var(--surface);
+    color: var(--text);
+  }
+
+  header a:hover,
+  footer a:hover {
+    background-color: var(--text);
+    color: var(--surface);
+  }
+
+  a,
+  nav a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .card,
+  table,
+  th,
+  td,
+  blockquote {
+    border: 2px solid var(--border);
+    box-shadow: none;
+  }
+
+  header {
+    border-bottom: 3px solid var(--border);
+  }
+
+  footer {
+    border-top: 3px solid var(--border);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
