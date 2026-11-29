@@ -27,7 +27,7 @@ img {
   border-radius: 0.5rem;
 }
 
-/* ========== text styles ========== */
+/* ============================== text styles ============================== */
 
 a {
   color: var(--primary);
@@ -73,7 +73,7 @@ blockquote {
   font-style: italic;
 }
 
-/* ========== layout styles ========== */
+/* ============================== layout styles ============================== */
 
 body {
   margin: 0;
@@ -104,12 +104,11 @@ header, footer {
 }
 
 header h1, footer h1 {
-  margin-bottom: 0.25rem;
+  margin-bottom: 0;
 }
 
 header p, footer p {
   margin-top: 0;
-  margin-bottom: 0;
 }
 
 .card {
@@ -131,7 +130,7 @@ header p, footer p {
   gap: 1.25rem;
 }
 
-/* ========== table ========== */
+/* ============================== table ============================== */
 
 table {
   width: 100%;
@@ -157,7 +156,7 @@ thead th {
   color: var(--surface);
 }
 
-/* ========== focus styles ========== */
+/* ============================== focus styles ============================== */
 
 .skip-link {
   position: absolute;
@@ -189,16 +188,39 @@ footer a:focus-visible {
   outline-offset: 2px;
 }
 
+/* ============================== media queries ============================== */
+
 @media (min-width: 40em) {
-  /* TODO */
+  main {
+    padding: 1.5rem;
+  }
+
+  .projekty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  header, footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.75rem 3rem;
+  }
+
+  .projekty-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  header, footer {
+    padding: 1.75rem 5rem;
+  }
+
+  main {
+    padding: 2rem 1rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
