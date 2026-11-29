@@ -93,6 +93,12 @@ blockquote {
   font-style: italic;
 }
 
+main a {
+  display: inline-block;
+  min-height: 1.5rem;
+  padding: 0.15rem 0.25rem;
+}
+
 /* ============================== layout styles ============================== */
 
 body {
@@ -164,6 +170,11 @@ table {
   border-collapse: collapse;
   background-color: var(--surface);
   border: 1px solid var(--border);
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
 }
 
 caption {
