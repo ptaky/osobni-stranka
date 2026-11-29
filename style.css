@@ -14,23 +14,36 @@
 
 * {
   box-sizing: border-box;
+}
 
-  p, a { font-size: 1.25rem; }
+p, a, li, td, th, blockquote {
+  font-size: 1.125rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0.5rem;
 }
 
 /* ========== text styles ========== */
 
 a {
   color: var(--primary);
-  text-decoration: none;
-
-  padding: 1rem 1.25rem;
-  border-radius: 0.5rem;
-
+  text-decoration: underline;
+  border-radius: 0.25rem;
 }
 
 a:hover {
   color: var(--secondary);
+}
+
+nav a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
 }
 
 header a,
@@ -40,7 +53,7 @@ footer a {
 
 header a:hover,
 footer a:hover {
-  color: var(--soft);
+  color: var(--surface);
   background-color: var(--secondary);
 }
 
@@ -48,13 +61,16 @@ ul {
   list-style: none;
   padding: 0;
   margin: 0;
-
   display: flex;
   flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
-li {
-  padding: 0 0.25rem;
+blockquote {
+  margin: 1rem 0 0 0;
+  padding: 0.75rem 1rem;
+  background-color: var(--bg);
+  font-style: italic;
 }
 
 /* ========== layout styles ========== */
@@ -62,30 +78,84 @@ li {
 body {
   margin: 0;
   padding: 0;
-
   background-color: var(--bg);
   color: var(--text);
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.5;
+  overflow-wrap: break-word;
 }
 
 main {
   padding: 1rem;
+  max-width: 75rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
 header, footer {
   background-color: var(--primary);
   color: var(--surface);
-  padding: 1rem 5rem;
-
+  padding: 1rem 1.5rem;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-
- h1 { margin-bottom: 0; }
- p { margin-top: 0; }
+  flex-direction: column;
+  gap: 1rem;
 }
 
+header h1, footer h1 {
+  margin-bottom: 0.25rem;
+}
+
+header p, footer p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.profilovka {
+  max-width: 12rem;
+  margin-bottom: 1rem;
+}
+
+.projekty-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+/* ========== table ========== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+thead th {
+  background-color: var(--primary);
+  color: var(--surface);
+}
 
 /* ========== focus styles ========== */
 
@@ -99,6 +169,7 @@ header, footer {
   z-index: 1000;
   border-radius: 0 0 0.5rem 0;
   font-weight: bold;
+  text-decoration: none;
 }
 
 .skip-link:focus-visible {
@@ -109,13 +180,14 @@ header, footer {
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid var(--primary);
+  outline-offset: 2px;
 }
 
 header a:focus-visible,
 footer a:focus-visible {
   outline: 3px solid var(--surface);
+  outline-offset: 2px;
 }
-
 
 @media (min-width: 40em) {
   /* TODO */

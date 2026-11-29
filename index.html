@@ -31,20 +31,34 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-           <img src="img/profilovka.jpg" alt="Ondřej Ptáček" class="profilovka">
+      <img src="img/profilovka.jpg" alt="Ondřej Ptáček" class="profilovka">
       <p>Ještě nejsem žádný odborník, ale rád bych se stal jedním z nich.</p>
+      <blockquote>
+        <p>„Pozornost je nejvzácnější a nejčistší formou štědrosti.“ — Simone Weil</p>
+      </blockquote>
     </section>
 
-    <section id="projekty" aria-labelledby="projekty-nadpis">
+    <section id="projekty" class="card" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
-      <article class="card">
-        <h3>Signál z Boreasu</h3>
-        <p>2D hra napsaná v Jave jakožto závěrečný projekt z předmětu Programování.</p>
-      </article>
+      <div class="projekty-grid">
+        <article class="card">
+          <img src="img/projekt1.png" alt="Ukázka ze hry Signál z Boreasu">
+          <h3>Signál z Boreasu</h3>
+          <p>2D hra napsaná v Javě jakožto závěrečný projekt z předmětu Programování.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/projekt2.png" alt="Rozhraní správce úkolů v C#">
+          <h3>Správce úkolů</h3>
+          <p>Konzolová a desktopová aplikace v C# pro organizaci školních povinností a termínů.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/projekt3.png" alt="Náhled responzivního webu horské chaty">
+          <h3>Web horské chaty</h3>
+          <p>Responzivní webová prezentace vytvořená pomocí HTML5 a moderního CSS Grid rozvržení.</p>
+        </article>
+      </div>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
