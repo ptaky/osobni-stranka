@@ -34,7 +34,7 @@ html {
   box-sizing: border-box;
 }
 
-p, a, li, td, th, blockquote {
+p, a, li, td, th {
   font-size: 1.125rem;
 }
 
@@ -84,13 +84,6 @@ ul {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-}
-
-blockquote {
-  margin: 1rem 0 0 0;
-  padding: 0.75rem 1rem;
-  background-color: var(--bg);
-  font-style: italic;
 }
 
 main a {
@@ -352,8 +345,7 @@ footer a:focus-visible {
   .card,
   table,
   th,
-  td,
-  blockquote {
+  td {
     border: 2px solid var(--border);
     box-shadow: none;
   }
@@ -397,8 +389,7 @@ footer a:focus-visible {
   .card,
   table,
   th,
-  td,
-  blockquote {
+  td {
     border: 2px solid CanvasText;
     box-shadow: none;
   }
@@ -456,8 +447,7 @@ footer a:focus-visible {
   .card,
   table,
   th,
-  td,
-  blockquote {
+  td {
     border: 2px solid #FFFFFF;
     box-shadow: none;
   }
