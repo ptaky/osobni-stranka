@@ -26,7 +26,7 @@
 | 1.2.3 | Audiodeskripce nebo mediální alternativa (předtočené) | A | Nevztahuje se | Stránka neobsahuje video. |
 | 1.2.4 | Titulky (živé) | AA | Nevztahuje se | Stránka neobsahuje živé vysílání. |
 | 1.2.5 | Audiodeskripce (předtočená) | AA | Nevztahuje se | Stránka neobsahuje video. |
-| 1.3.1 | Informace a vztahy | A | Splněno | Použity sémantické značky (`header`, `nav`, `main`, `section`, `article`, `footer`, `blockquote`, `address`), nadpisy `h1`–`h3` bez přeskakování úrovní a tabulka s `caption` a `th scope`. |
+| 1.3.1 | Informace a vztahy | A | Splněno | Použity sémantické značky (`header`, `nav`, `main`, `section`, `article`, `footer`, `address`), nadpisy `h1`–`h3` bez přeskakování úrovní a tabulka s `caption` a `th scope`. |
 | 1.3.2 | Smysluplné pořadí | A | Splněno | Pořadí prvků v DOM odpovídá vizuálnímu pořadí čtení na všech zařízeních. |
 | 1.3.3 | Smyslové charakteristiky | A | Splněno | Pokyny a navigace se neodkazují pouze na tvar, velikost nebo umístění prvku. |
 | 1.3.4 | Orientace | AA | Splněno | Stránka funguje na výšku i na šířku bez omezení orientace obrazovky. |
